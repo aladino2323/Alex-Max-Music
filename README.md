@@ -80,8 +80,8 @@ Il PC deve restare acceso mentre ascolti: è lui che passa i brani alla cassa.
 Al primo avvio vai in **Le mie cartelle**, scegli dove tieni la musica e premi ▶ su un brano.
 
 **Gli aggiornamenti arrivano da soli** (dalla versione 1.0.23): quando ne esce uno, in alto compare «È disponibile Alex-Max …». Premi
-**Scarica e installa**: Alex-Max scarica la versione nuova, controlla che il file sia proprio quello pubblicato, si chiude, si aggiorna e
-si riapre. Brani, playlist, compilation e statistiche restano. Senza il tuo clic non si aggiorna mai.
+**Scarica e installa**: Alex-Max scarica la versione nuova, controlla che il file sia proprio quello pubblicato e che porti la firma di
+Alex-Max (dalla versione 1.0.31), si chiude, si aggiorna e si riapre. Brani, playlist, compilation e statistiche restano. Senza il tuo clic non si aggiorna mai.
 
 ## Domande frequenti
 
@@ -100,8 +100,9 @@ browser che apre una pagina: non manda niente di tuo, né i brani né le cartell
 
 ## Progetto personale
 
-Alex-Max è un progetto personale, offerto gratuitamente così com'è, senza garanzie. Usa componenti di altri, ciascuno con la sua
-licenza: l'elenco è in [COMPONENTI.md](COMPONENTI.md).
+Alex-Max è un progetto personale, offerto gratuitamente così com'è, senza garanzie. Puoi usarlo e regalarlo a chi vuoi, ma non
+modificarlo né venderlo: le regole sono in [LICENSE](LICENSE). Usa componenti di altri, ciascuno con la sua licenza: l'elenco è in
+[COMPONENTI.md](COMPONENTI.md).
 
 Google, Google Cast, Google Nest e Google Home sono marchi di Google LLC. Alex-Max non è collegato a Google né approvato da Google.
 YouTube e Spotify sono marchi dei rispettivi proprietari.
@@ -115,5 +116,5 @@ YouTube e Spotify sono marchi dei rispettivi proprietari.
 **Alex-Max** is a free Windows app that plays the music on your PC on your **Google Cast** speakers at home. Your folders become
 playlists; it also offers compilations, resume-where-you-left-off, a **"Regia"** mixing desk to compare up to three versions of a song
 with effects, and **statistics** on loudness and listening habits. Everything stays on your PC; once a day it only asks GitHub whether a new version is out, and updates install with one click. The
-interface is in Italian.
+interface is in Italian. Free to use and share, not to modify or sell: see [LICENSE](LICENSE).
 [Download for Windows](https://github.com/aladino2323/Alex-Max-Music/releases/latest/download/Installa-Alex-Max.exe).
