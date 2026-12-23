@@ -1,7 +1,7 @@
 # Componenti di altri usati da Alex-Max
 
-Alex-Max usa questi componenti, ciascuno con la sua licenza. I componenti restano dei loro autori; i testi completi delle licenze sono ai
-collegamenti indicati.
+Alex-Max usa questi componenti, ciascuno con la sua licenza. I componenti restano dei loro autori. I testi completi delle licenze sono
+anche dentro Alex-Max installato, nella cartella «licenze» (dalla versione 1.0.28).
 
 ## Programma (.NET, per Windows)
 
@@ -14,6 +14,7 @@ collegamenti indicati.
 | Npgsql e Npgsql.EntityFrameworkCore.PostgreSQL | PostgreSQL License |
 | Microsoft Edge WebView2 (SDK e runtime di Windows) | Licenza Microsoft del pacchetto Microsoft.Web.WebView2 |
 | ATL .NET (z440.atl.core): lettura di titoli, durate e copertine | MIT |
+| Ude (Ude.NetStandard): riconoscimento dei caratteri nei titoli dei brani | Mozilla Public License 1.1 (oppure GPL 2 / LGPL 2.1) · sorgenti: https://github.com/yinyue200/ude |
 
 ## Pagine (dentro la finestra)
 

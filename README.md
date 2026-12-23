@@ -35,7 +35,8 @@ come file nuovo. Gli effetti si sentono sulle casse del PC o in cuffia: alla cas
 📊 **Statistiche.** Quale brano si sente più forte o più piano degli altri dell'album, e di quanto lo abbasseranno YouTube e Spotify. Quali
 brani ascolti fino in fondo, e in che punto li salti: se è sempre lo stesso, forse lì c'è qualcosa da rivedere.
 
-🔒 **Tutto resta sul tuo PC.** Niente cloud, niente pubblicità, niente dati che escono di casa. La copia di sicurezza la fai tu, quando vuoi.
+🔒 **Tutto resta sul tuo PC.** Niente cloud, niente pubblicità, nessun dato tuo che esce di casa. La copia di sicurezza la fai tu, quando vuoi.
+L'unica cosa che Alex-Max chiede a Internet, una volta al giorno, è a GitHub se c'è una versione nuova.
 
 <table>
   <tr>
@@ -78,7 +79,9 @@ Il PC deve restare acceso mentre ascolti: è lui che passa i brani alla cassa.
 
 Al primo avvio vai in **Le mie cartelle**, scegli dove tieni la musica e premi ▶ su un brano.
 
-Per aggiornare, scarica la versione nuova e installala sopra quella che hai: brani, playlist, compilation e statistiche restano.
+**Gli aggiornamenti arrivano da soli** (dalla versione 1.0.23): quando ne esce uno, in alto compare «È disponibile Alex-Max …». Premi
+**Scarica e installa**: Alex-Max scarica la versione nuova, controlla che il file sia proprio quello pubblicato, si chiude, si aggiorna e
+si riapre. Brani, playlist, compilation e statistiche restano. Senza il tuo clic non si aggiorna mai.
 
 ## Domande frequenti
 
@@ -89,6 +92,9 @@ vengono mai modificati né spostati.
 su YouTube resta quella ufficiale.
 
 **Posso usare più casse?** Alex-Max trova tutte le casse Google Cast della rete e fa suonare quella che scegli.
+
+**Alex-Max manda i miei dati da qualche parte?** No. Una volta al giorno chiede a GitHub qual è l'ultima versione pubblicata, come fa un
+browser che apre una pagina: non manda niente di tuo, né i brani né le cartelle né quello che ascolti.
 
 **Come si disinstalla?** Da Impostazioni di Windows → App → App installate → Alex-Max → Disinstalla. La tua musica non viene toccata.
 
@@ -108,5 +114,6 @@ YouTube e Spotify sono marchi dei rispettivi proprietari.
 
 **Alex-Max** is a free Windows app that plays the music on your PC on your **Google Cast** speakers at home. Your folders become
 playlists; it also offers compilations, resume-where-you-left-off, a **"Regia"** mixing desk to compare up to three versions of a song
-with effects, and **statistics** on loudness and listening habits. Everything stays on your PC. The interface is in Italian.
+with effects, and **statistics** on loudness and listening habits. Everything stays on your PC; once a day it only asks GitHub whether a new version is out, and updates install with one click. The
+interface is in Italian.
 [Download for Windows](https://github.com/aladino2323/Alex-Max-Music/releases/latest/download/Installa-Alex-Max.exe).
