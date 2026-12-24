@@ -17,8 +17,9 @@ Alex-Max è gratuito, ma non è software libero: puoi usarlo, non modificarlo.
    modificate. Restano salvi i casi in cui la legge lo permette espressamente e non può essere vietato da una licenza.
 
 4. Componenti di altri autori
-   Alex-Max contiene componenti di altri autori (elenco in COMPONENTI.md e nella cartella «licenze» del programma). Ognuno
-   resta sotto la propria licenza, e questa licenza non toglie nessuno dei diritti che quelle licenze ti danno.
+   Alex-Max contiene componenti di altri autori. L'elenco è in COMPONENTI.md sulla pagina di Alex-Max e, nel programma
+   installato, nella cartella «licenze» (file «LEGGIMI - componenti.txt»). Ognuno resta sotto la propria licenza, e questa
+   licenza non toglie nessuno dei diritti che quelle licenze ti danno.
 
 5. Nome e icona
    Il nome «Alex-Max» e la sua icona non si possono usare per altri programmi o per far credere che una copia modificata sia
@@ -36,9 +37,9 @@ Alex-Max è gratuito, ma non è software libero: puoi usarlo, non modificarlo.
 
 Alex-Max free-use licence (summary in English; the Italian text above prevails)
 
-Alex-Max is free of charge, but it is not open source. Anyone may download, install and use it for free, at home or at work.
-You may share the original, unmodified installer free of charge, pointing to the official page. You may not sell it,
+Alex-Max is free of charge, but it is not open source. Anyone may download, install and use it for free, at home or at
+work. You may share the original, unmodified installer free of charge, pointing to the official page. You may not sell it,
 modify it, translate it, decompile or disassemble it, or distribute modified copies, except where the law expressly allows
-it. Third-party components keep their own licences (see COMPONENTI.md), and nothing here limits the rights those licences
-give you. The name "Alex-Max" and its icon may not be used for other software. Alex-Max is provided "as is", without
-warranty of any kind.
+it. Third-party components keep their own licences (see COMPONENTI.md, or the «licenze» folder of the installed program),
+and nothing here limits the rights those licences give you. The name "Alex-Max" and its icon may not be used for other
+software. Alex-Max is provided "as is", without warranty of any kind.

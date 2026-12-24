@@ -72,12 +72,15 @@ Il PC deve restare acceso mentre ascolti: è lui che passa i brani alla cassa.
 ## Installazione
 
 1. **Scarica** [Installa-Alex-Max.exe](https://github.com/aladino2323/Alex-Max-Music/releases/latest/download/Installa-Alex-Max.exe).
-2. **Aprilo.** Alex-Max non ha ancora una firma digitale, quindi Windows può mostrare l'avviso «Windows ha protetto il PC»: premi
+2. **Aprilo.** Alex-Max non ha un certificato di firma di Windows, quindi Windows può mostrare l'avviso «Windows ha protetto il PC»: premi
    **Ulteriori informazioni**, poi **Esegui comunque**.
 3. **Segui l'installazione.** Windows può chiedere il permesso di aprire una porta per la musica verso la cassa: rispondi **Sì**. Alla fine
    trovi l'icona **Alex-Max** sul desktop.
 
 Al primo avvio vai in **Le mie cartelle**, scegli dove tieni la musica e premi ▶ su un brano.
+
+**Passo per passo:** la [guida](GUIDA.md) spiega i primi passi (rete privata, cassa, cartelle, primo ascolto), tutte le pagine e cosa
+fare se qualcosa non va. La stessa guida è dentro Alex-Max, in Impostazioni → Guida.
 
 **Gli aggiornamenti arrivano da soli** (dalla versione 1.0.23): quando ne esce uno, in alto compare «È disponibile Alex-Max …». Premi
 **Scarica e installa**: Alex-Max scarica la versione nuova, controlla che il file sia proprio quello pubblicato e che porti la firma di
